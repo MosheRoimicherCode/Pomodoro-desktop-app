@@ -13,3 +13,5 @@ Estudo, avaliações, preferências e atalhos de pastas ficam no computador. O t
 Execute `npm test` para testar o motor do timer e os cálculos. Execute `npm run build` para preparar os arquivos da interface. Em seguida, use `windows/build.ps1` em Windows x64 com o SDK WebView2 disponível. O script lista o caminho do executável gerado.
 
 A interface usa módulos JavaScript, CSS e Canvas. A janela Windows usa WinForms com WebView2 e persiste o estado em SQLite. Chuva, café e floresta são texturas sintetizadas. Os PNGs são exportados sob demanda a partir da semente guardada no bloco.
+
+![Uploading image.png…]()
