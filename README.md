@@ -14,4 +14,5 @@ Execute `npm test` para testar o motor do timer e os cálculos. Execute `npm run
 
 A interface usa módulos JavaScript, CSS e Canvas. A janela Windows usa WinForms com WebView2 e persiste o estado em SQLite. Chuva, café e floresta são texturas sintetizadas. Os PNGs são exportados sob demanda a partir da semente guardada no bloco.
 
-![Uploading image.png…]()
+<img width="785" height="569" alt="pomodoro" src="https://github.com/user-attachments/assets/042ed6ed-5044-434e-8cb3-cb8fbffbb600" />
+<img width="785" height="569" alt="pomodoro2" src="https://github.com/user-attachments/assets/22983ded-7fae-438d-bac8-4aa125ffd8ad" />
